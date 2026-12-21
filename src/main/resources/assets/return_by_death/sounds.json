@@ -1,0 +1,10 @@
+{
+  "return_by_death": {
+    "sounds": [
+      {
+        "name": "return_by_death:return_by_death",
+        "stream": false
+      }
+    ]
+  }
+}
